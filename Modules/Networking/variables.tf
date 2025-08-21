@@ -1,0 +1,10 @@
+variable "azurerm_resource_group_name" {}
+variable "Resource_location" {}
+variable "subnet_name" {}
+variable "address_prefixes" {}
+variable "address_space" {}
+variable "public_ip_name" {}
+variable "NIC_name" {}
+variable "NSG_name" {}
+variable "NAT_gateway_name" {}
+variable "Vnet_name" {}
